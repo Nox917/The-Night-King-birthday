@@ -1,0 +1,114 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    color: #ffffff;
+   background: hsla(228, 9%, 90%, 1);
+
+    background: linear-gradient(270deg, hsla(228, 9%, 90%, 1) 0%, hsla(211, 44%, 48%, 1) 39%, hsla(233, 77%, 10%, 1) 84%);
+
+    background: -moz-linear-gradient(270deg, hsla(228, 9%, 90%, 1) 0%, hsla(211, 44%, 48%, 1) 39%, hsla(233, 77%, 10%, 1) 84%);
+
+    background: -webkit-linear-gradient(270deg, hsla(228, 9%, 90%, 1) 0%, hsla(211, 44%, 48%, 1) 39%, hsla(233, 77%, 10%, 1) 84%);
+
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#E2E3E7", endColorstr="#4579B1", GradientType=1 );
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+    width: 180px;
+    height: 150px;
+    border-radius: 5%;
+    border: 6px solid #060B2E;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #060B2E;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #060B2E;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid #060B2E;
+    border-radius: 10px;
+    background-image: url("images/aryadead.jpeg");
+    background-size: cover;
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://64.media.tumblr.com/e15c9f30e793963da31fd8bfac293894/tumblr_ozai5qB3Sy1wb7qmlo8_r1_400.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUybXN4ZnVhM3YzZzZidWllY3dkazJ5N2FuenpkeHIxazYyc3FhMTFyaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KfCL9Gp4WSFzO/200w.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("https://reactiongifs.me/cdn-cgi/imagedelivery/S36QsAbHn6yI9seDZ7V8aA/33583fca-549a-47e8-786a-a674bd814200/w=500");
+}
+
+#gift-img-badass:hover {
+    background-image: url("https://media.tenor.com/gvTOXz5dnFcAAAAM/daenerys.gif");
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://i.makeagif.com/media/5-05-2019/97XUXB.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
